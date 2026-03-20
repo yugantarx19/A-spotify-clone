@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="icon" type="image/x-icon" href="spotify-icon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="spotify.css">
+</head>
+
+<body>
+    <nav class="navigation-bar">
+        <div class="nav-left-half">
+            <div class="logo">
+                <i class="fa-brands fa-spotify"></i>
+            </div>
+            <div class="home-icon"><i class="fa-solid fa-house"></i></div>
+            <div class="search-bar">
+                <div class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <button class="search-field"><input type="text" name="search" id="search-id"
+                        placeholder="What do you want to play?"> </button>
+                <div class="browse-icon"><i class="fa-solid fa-folder-open"></i></div>
+            </div>
+
+        </div>
+        <div class="nav-right-half">
+            <div class="right-half-p1">
+                <p>Premium</p>
+                <p>Support</p>
+                <p>Download</p>
+            </div>
+            <div class="right-half-p2">
+                <div class="download-icon"><i class="fa-regular fa-circle-down"></i></div>
+                <div>Install App</div>
+                <div>Sign up</div>
+                <button class="login-btn" type="button">Log in</button>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <div class="side-bar">
+            <div class="your-library-section">
+                <h4>Your Library</h4>
+                <button class="create"><i id="create" class="fa-solid fa-plus"></i>Create</button>
+            </div>
+            <div class="library-container">
+                <div class="boxes">
+                    <h4>Create your first playlist</h4>
+                    <p>It's easy,we'll help you</p>
+                    <button type="button">Create playlist</button>
+                </div>
+                <div class="boxes ">
+                    <h4>Lets's find some podcasts to follow</h4>
+                    <p>We'll keep you updated on new episodes</p>
+                    <button type="button">Browse podcast</button>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="copyright-section">
+                <a href="">Legal</a>
+                <a href="">Safety & PrivacyCenter</a>
+                <a href="">Privacy Policy</a>
+                <a href="">AboutAds</a>
+                <a href="">Accessibility</a>
+                <div class="cookies">Cookies</div>
+            </div>
+            <div class="language-btn">
+                <button type="button">English</button>
+            </div> -->
+        </div>
+        <div class="music-section">
+            <div class="sub-music-section">
+                <h2>Popular songs</h2>
+                <div class="song-container">
+                    <div class="song-cards">
+                        <img src="imgs/1.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/2.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/3.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/4.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/5.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/6.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/1.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/2.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sub-music-section">
+                <h2>Popular artists</h2>
+                <div class="song-container">
+                    <div class="song-cards">
+                        <img src="imgs/1.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/2.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/3.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/4.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/5.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/6.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/1.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/2.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sub-music-section">
+                <h2>Popular artists</h2>
+                <div class="song-container">
+                    <div class="song-cards">
+                        <img src="imgs/1.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/2.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/3.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/4.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/5.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/6.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/1.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                    <div class="song-cards">
+                        <img src="imgs/2.jpg" alt="">
+                        <div class="play-btn"><i class="fa-solid fa-circle-play"></i></div>
+                        <div class="song-title">Bairan</div>
+                        <div class="singers">Banjaare</div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </main>
+    <footer>
+        <div class="currently-playing-song">
+            <img src="imgs/1.jpg" alt="">
+            <div class="current-song">
+                <div class="song">Bairan</div>
+                <div class="song-artists">Banjaare</div>
+            </div>
+
+        </div>
+        <div class="controllers">
+            <div class="control-btn">
+                <div id="shuffle"><i class="control-btn1 fa-solid fa-shuffle"></i></div>
+                <div id="backward"><i class="control-btn1 fa-solid fa-backward-step"></i></div>
+                <div id="play"><i class="control-btn12 fa-solid fa-circle-play"></i></div>
+                <div id="forward"><i class="control-btn1 fa-solid fa-forward-step"></i></div>
+                <div id="repeat"><i class="control-btn1 fa-solid fa-repeat"></i></div>
+            </div>
+            <div class="progress-box">
+                <input id="progress-bar" type="range" value="0">
+            </div>
+        </div>
+        <div class="blank-space"></div>
+    </footer>
+</body>
+
+</html>
